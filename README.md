@@ -1,8 +1,8 @@
-# Deck Lab
+# DeckLab
 
 **Português** · English below
 
-O Deck Lab monta e analisa decks de Commander: Brawl Competitivo e Brawl Casual do MTG Arena, e EDH de papel ou online. Cada um
+O DeckLab monta e analisa decks de Commander: Brawl Competitivo e Brawl Casual do MTG Arena, e EDH de papel ou online. Cada um
 instala a própria cópia, e os seus decks e partidas ficam só no seu computador.
 
 ## Baixar
@@ -10,24 +10,26 @@ instala a própria cópia, e os seus decks e partidas ficam só no seu computado
 **[A versão mais nova](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: o instalador, o que há de novo e
 como instalar.
 
-**[Kit inicial](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v7.5.0/Deck-Lab_starter-kit.decklab)** (203 MB): alguns decks e cartas personalizadas para começar. Com o
-Deck Lab instalado, abra-o em Recursos > Carregar decks/cartas….
+**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.0/DeckLab_Pokemon-kit.zip)** (401 MB,
+precisa do DeckLab 8.0): 113 cartas - 100 impressões de cartas reais com arte Pokémon, 12 fichas e uma carta nova - e o deck de
+Jodah feito com elas. Extraia o .zip e, com o DeckLab instalado, abra os três arquivos na ordem - 1, 2 e 3 - com
+*Recursos › Carregar Decks/Cartas…*; o deck vem no último.
 
 ## Precisa de
 
 - Windows 10 ou 11.
 - Internet, para os dados das cartas (Scryfall).
 - Para importar partidas do MTG Arena: o Arena instalado neste computador, com Options > Account > Detailed Logs (Plugin Support)
-  ligado, e o Arena ligado no Deck Lab em Configurações > MTG Arena… (ele vem desligado). O app encontra o Arena da Steam, do
+  ligado, e *Usar o MTG Arena* marcado no DeckLab, em *Configurações › MTG Arena…* (vem desmarcado). O app encontra o Arena da Steam, do
   instalador próprio e da Epic Games; se não encontrar, o mesmo diálogo recebe a pasta.
 
 ## Seus dados
 
 - Decks e partidas ficam no próprio app, neste computador.
-- Um backup é gravado a cada abertura em `Documentos\Deck Lab\Backups`, e outro ao fechar, se algo mudou; as imagens das cartas
-  personalizadas ficam ao lado, na pasta Pictures. Dados > Criar um backup grava um quando você quiser, e Dados > Restaurar um
-  backup… traz um de volta.
-- Para atualizar, salve e feche o Deck Lab e rode o instalador novo; deixe "Remover dados do programa" desmarcado (Como instalar,
+- Cada abertura e cada fechamento gravam um backup em `Documentos\DeckLab\Backups`, se algo mudou desde o último; as imagens das cartas
+  personalizadas ficam ao lado, na pasta DeckLab Pictures. *Dados › Criar um Backup* grava um quando você quiser, e *Dados › Restaurar
+  um Backup* traz um de volta.
+- Para atualizar, salve e feche o DeckLab e rode o instalador novo; deixe "Remover dados do programa" desmarcado (Como instalar,
   na página da versão).
 
 ## Encontrou um erro ou tem uma sugestão?
@@ -40,7 +42,7 @@ graça). Os relatos são públicos: não anexe seu backup nem nada pessoal.
 
 **English**
 
-Deck Lab builds and analyses Commander decks: MTG Arena's Competitive and Casual Brawl, and paper or online EDH. Everyone installs
+DeckLab builds and analyses Commander decks: MTG Arena's Competitive and Casual Brawl, and paper or online EDH. Everyone installs
 their own copy, and their decks and games stay on their own computer.
 
 ## Download
@@ -48,24 +50,26 @@ their own copy, and their decks and games stay on their own computer.
 **[The newest version](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: the installer, what is new and how
 to install it.
 
-**[Starter kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v7.5.0/Deck-Lab_starter-kit.decklab)** (203 MB): a few decks and custom cards to start with. With Deck Lab
-installed, open it with Features > Load decks/cards….
+**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.0/DeckLab_Pokemon-kit.zip)** (401 MB,
+needs DeckLab 8.0): 113 cards - 100 printings of real cards with Pokémon art, 12 tokens and one new card - and the Jodah deck
+built with them. Extract the .zip and, with DeckLab installed, open its three files in order - 1, 2 and 3 - with
+*Features › Load Decks/Cards…*; the deck comes in the last.
 
 ## Needs
 
 - Windows 10 or 11.
 - Internet, for card data (Scryfall).
 - To import games from MTG Arena: Arena installed on this computer, with Options > Account > Detailed Logs (Plugin Support) on,
-  and Arena turned on in Deck Lab with Settings > MTG Arena… (it starts off). The app finds Arena from Steam, its own installer
+  and *Use MTG Arena* ticked in DeckLab, in *Settings › MTG Arena…* (it starts unticked). The app finds Arena from Steam, its own installer
   and Epic Games; if it does not, the same dialog takes the folder.
 
 ## Your data
 
 - Decks and games live in the app itself, on this computer.
-- A backup is written at each start to `Documents\Deck Lab\Backups`, and another on closing, when anything changed; custom cards'
-  pictures are kept beside them, in the Pictures folder. Data > Create a backup writes one whenever you want, and Data > Restore a
-  backup… brings one back.
-- To update, save and close Deck Lab and run the new installer; leave "Delete the application data" unticked (How to install, on
+- Each start and each close write a backup to `Documents\DeckLab\Backups`, when anything changed since the newest one; custom cards'
+  pictures are kept beside them, in the DeckLab Pictures folder. *Data › Create a Backup* writes one whenever you want, and *Data › Restore
+  a Backup* brings one back.
+- To update, save and close DeckLab and run the new installer; leave "Delete the application data" unticked (How to install, on
   the version's page).
 
 ## Found a bug, or have a suggestion?

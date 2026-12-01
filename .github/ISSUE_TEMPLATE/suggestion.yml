@@ -1,5 +1,5 @@
 name: Sugestão / Suggestion
-description: Uma melhoria ou algo novo para o Deck Lab. / An improvement or something new for Deck Lab.
+description: Uma melhoria ou algo novo para o DeckLab. / An improvement or something new for DeckLab.
 labels: ["enhancement"]
 body:
   - type: markdown

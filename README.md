@@ -10,7 +10,7 @@ instala a própria cópia, e os seus decks e partidas ficam só no seu computado
 **[A versão mais nova](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: o instalador, o que há de novo e
 como instalar.
 
-**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.0/DeckLab_Pokemon-kit.zip)** (401 MB,
+**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.1/DeckLab_Pokemon-kit.zip)** (401 MB,
 precisa do DeckLab 8.0): 113 cartas - 100 impressões de cartas reais com arte Pokémon, 12 fichas e uma carta nova - e o deck de
 Jodah feito com elas. Extraia o .zip e, com o DeckLab instalado, abra os três arquivos na ordem - 1, 2 e 3 - com
 *Recursos › Carregar Decks/Cartas…*; o deck vem no último.
@@ -50,7 +50,7 @@ their own copy, and their decks and games stay on their own computer.
 **[The newest version](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: the installer, what is new and how
 to install it.
 
-**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.0/DeckLab_Pokemon-kit.zip)** (401 MB,
+**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.1/DeckLab_Pokemon-kit.zip)** (401 MB,
 needs DeckLab 8.0): 113 cards - 100 printings of real cards with Pokémon art, 12 tokens and one new card - and the Jodah deck
 built with them. Extract the .zip and, with DeckLab installed, open its three files in order - 1, 2 and 3 - with
 *Features › Load Decks/Cards…*; the deck comes in the last.

@@ -2,23 +2,28 @@
 
 **Português** · English below
 
-O DeckLab monta e analisa decks de Commander: Brawl Competitivo e Brawl Casual do MTG Arena, e EDH de papel ou online. Cada um
-instala a própria cópia, e os seus decks e partidas ficam só no seu computador.
+O DeckLab é uma biblioteca de decks e um criador de cartas personalizadas, com análise de partidas, para Commander: Brawl
+Competitivo e Brawl Casual do MTG Arena, e EDH de papel ou online. Cada um instala a própria cópia, e os seus decks, cartas e
+partidas ficam só no seu computador.
 
 ## Baixar
 
 **[A versão mais nova](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: o instalador, o que há de novo e
 como instalar.
 
-**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.2/DeckLab_Pokemon-kit.zip)** (401 MB,
+**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_Pokemon-kit.zip)** (401 MB,
 precisa do DeckLab 8.0): 113 cartas - 100 impressões de cartas reais com arte Pokémon, 12 fichas e uma carta nova - e o deck de
 Jodah feito com elas. Extraia o .zip e, com o DeckLab instalado, abra os três arquivos na ordem - 1, 2 e 3 - com
 *Recursos › Carregar Decks/Cartas…*; o deck vem no último.
 
+**[Kit League of Legends](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_LoL-kit.zip)** (123 MB):
+44 cartas - 39 campeões de League of Legends e 5 fichas - e 36 decks de EDH feitos com elas, cada um liderado por um ou dois
+campeões, numa pasta LOL. Extraia o .zip e, com o DeckLab instalado, abra o arquivo com *Recursos › Carregar Decks/Cartas…*.
+
 ## Precisa de
 
 - Windows 10 ou 11.
-- Internet, para os dados das cartas (Scryfall).
+- Internet, para os dados das cartas (Scryfall) e para saber se há um DeckLab mais novo (GitHub).
 - Para importar partidas do MTG Arena: o Arena instalado neste computador, com Options > Account > Detailed Logs (Plugin Support)
   ligado, e *Usar o MTG Arena* marcado no DeckLab, em *Configurações › MTG Arena…* (vem desmarcado). O app encontra o Arena da Steam, do
   instalador próprio e da Epic Games; se não encontrar, o mesmo diálogo recebe a pasta.
@@ -42,23 +47,27 @@ graça). Os relatos são públicos: não anexe seu backup nem nada pessoal.
 
 **English**
 
-DeckLab builds and analyses Commander decks: MTG Arena's Competitive and Casual Brawl, and paper or online EDH. Everyone installs
-their own copy, and their decks and games stay on their own computer.
+DeckLab is a deck library and custom card maker, with match analysis, for Commander: MTG Arena's Competitive and Casual Brawl, and
+paper or online EDH. Everyone installs their own copy, and their decks, cards and games stay on their own computer.
 
 ## Download
 
 **[The newest version](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: the installer, what is new and how
 to install it.
 
-**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.0.2/DeckLab_Pokemon-kit.zip)** (401 MB,
+**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_Pokemon-kit.zip)** (401 MB,
 needs DeckLab 8.0): 113 cards - 100 printings of real cards with Pokémon art, 12 tokens and one new card - and the Jodah deck
 built with them. Extract the .zip and, with DeckLab installed, open its three files in order - 1, 2 and 3 - with
 *Features › Load Decks/Cards…*; the deck comes in the last.
 
+**[League of Legends kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_LoL-kit.zip)** (123 MB):
+44 cards - 39 League of Legends champions and 5 tokens - and 36 EDH decks built with them, each led by one or two champions, in a
+folder named LOL. Extract the .zip and, with DeckLab installed, open the file with *Features › Load Decks/Cards…*.
+
 ## Needs
 
 - Windows 10 or 11.
-- Internet, for card data (Scryfall).
+- Internet, for card data (Scryfall) and to know whether a newer DeckLab is out (GitHub).
 - To import games from MTG Arena: Arena installed on this computer, with Options > Account > Detailed Logs (Plugin Support) on,
   and *Use MTG Arena* ticked in DeckLab, in *Settings › MTG Arena…* (it starts unticked). The app finds Arena from Steam, its own installer
   and Epic Games; if it does not, the same dialog takes the folder.

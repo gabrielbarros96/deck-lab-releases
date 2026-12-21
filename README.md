@@ -11,12 +11,12 @@ partidas ficam só no seu computador.
 **[A versão mais nova](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: o instalador, o que há de novo e
 como instalar.
 
-**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_Pokemon-kit.zip)** (401 MB,
+**[Kit Pokémon](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.1/DeckLab_Pokemon-kit.zip)** (401 MB,
 precisa do DeckLab 8.0): 113 cartas - 100 impressões de cartas reais com arte Pokémon, 12 fichas e uma carta nova - e o deck de
 Jodah feito com elas. Extraia o .zip e, com o DeckLab instalado, abra os três arquivos na ordem - 1, 2 e 3 - com
 *Recursos › Carregar Decks/Cartas…*; o deck vem no último.
 
-**[Kit League of Legends](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_LoL-kit.zip)** (123 MB):
+**[Kit League of Legends](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.1/DeckLab_LoL-kit.zip)** (123 MB):
 44 cartas - 39 campeões de League of Legends e 5 fichas - e 36 decks de EDH feitos com elas, cada um liderado por um ou dois
 campeões, numa pasta LOL. Extraia o .zip e, com o DeckLab instalado, abra o arquivo com *Recursos › Carregar Decks/Cartas…*.
 
@@ -55,12 +55,12 @@ paper or online EDH. Everyone installs their own copy, and their decks, cards an
 **[The newest version](https://github.com/gabrielbarros96/deck-lab-releases/releases/latest)**: the installer, what is new and how
 to install it.
 
-**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_Pokemon-kit.zip)** (401 MB,
+**[Pokémon kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.1/DeckLab_Pokemon-kit.zip)** (401 MB,
 needs DeckLab 8.0): 113 cards - 100 printings of real cards with Pokémon art, 12 tokens and one new card - and the Jodah deck
 built with them. Extract the .zip and, with DeckLab installed, open its three files in order - 1, 2 and 3 - with
 *Features › Load Decks/Cards…*; the deck comes in the last.
 
-**[League of Legends kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.0/DeckLab_LoL-kit.zip)** (123 MB):
+**[League of Legends kit](https://github.com/gabrielbarros96/deck-lab-releases/releases/download/v8.1.1/DeckLab_LoL-kit.zip)** (123 MB):
 44 cards - 39 League of Legends champions and 5 tokens - and 36 EDH decks built with them, each led by one or two champions, in a
 folder named LOL. Extract the .zip and, with DeckLab installed, open the file with *Features › Load Decks/Cards…*.
 
